@@ -36,6 +36,14 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.118 · KZ-RELEASE-168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.118)**
+
+- **Account & membership:** choose a plan in one panel and continue to Stripe. You can reopen or copy the same checkout link. / Elige tu plan en un solo panel y continúa a Stripe. Puedes reabrir o copiar el mismo enlace de pago.
+- **Persistent sign-in:** to enable it after upgrading, select your existing Google account once from Account. / Para activarlo tras actualizar, selecciona tu misma cuenta de Google una vez desde Cuenta.
+- **Sign-out:** account-based access ends locally right away. Active device lifetime licenses keep their benefits and are identified in Account. / El acceso de la cuenta termina de inmediato en el equipo. Las licencias vitalicias activas conservan sus beneficios y aparecen identificadas en Cuenta.
+
+### Previous release / Versión anterior
+
 **[3.2.47.109 — KZ-RELEASE-158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.109)**
 
 - **AFK Autobuy:** assigned-key start/stop, hold or repeat compatibility, and optional screen muting while enabled rare alerts remain active. / Tecla asignada para iniciar/detener, sostenido o repetición y silencio opcional conservando los avisos habilitados.
