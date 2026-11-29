@@ -36,13 +36,21 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.128 · KZ-RELEASE-178](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.128)**
+
+- **Holiday splash / Portada festiva.** Christmas and New Year greetings in English, with three extra seconds on screen. / Saludos de Navidad y Año Nuevo en inglés, con tres segundos más en pantalla.
+- **Brainrot Market.** Open the marketplace from Profiles. Brainrot Scanner and Live Test are paused. / Acceso al mercado desde Perfiles. Brainrot Scanner y Prueba en vivo quedan en pausa.
+- **Minimize to tray / Minimizar junto al reloj.** Available in Settings → Appearance. / Disponible en Ajustes → Apariencia.
+
+### Previous release / Versión anterior
+
 **[3.2.47.118 · KZ-RELEASE-168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.118)**
 
 - **Account & membership:** choose a plan in one panel and continue to Stripe. You can reopen or copy the same checkout link. / Elige tu plan en un solo panel y continúa a Stripe. Puedes reabrir o copiar el mismo enlace de pago.
 - **Persistent sign-in:** to enable it after upgrading, select your existing Google account once from Account. / Para activarlo tras actualizar, selecciona tu misma cuenta de Google una vez desde Cuenta.
 - **Sign-out:** account-based access ends locally right away. Active device lifetime licenses keep their benefits and are identified in Account. / El acceso de la cuenta termina de inmediato en el equipo. Las licencias vitalicias activas conservan sus beneficios y aparecen identificadas en Cuenta.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.109 — KZ-RELEASE-158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.109)**
 
