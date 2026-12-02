@@ -36,13 +36,19 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.131 · KZ-RELEASE-181](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.131)**
+
+- **GeForce NOW Recovery / Recuperación de GeForce NOW.** The session-limit notice is recognized in 32 language variants, including Spanish (Mexico). With Auto recovery enabled, Kanblaz restarts the affected Fortnite window in the same position and profile. / Kanblaz reconoce el aviso de límite de sesión en 32 variantes, incluido el español de México. Con Recuperación auto. activada, reabre la ventana de Fortnite afectada con el mismo perfil y posición.
+
+### Previous release / Versión anterior
+
 **[3.2.47.128 · KZ-RELEASE-178](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.128)**
 
 - **Holiday splash / Portada festiva.** Christmas and New Year greetings in English, with three extra seconds on screen. / Saludos de Navidad y Año Nuevo en inglés, con tres segundos más en pantalla.
 - **Brainrot Market.** Open the marketplace from Profiles. Brainrot Scanner and Live Test are paused. / Acceso al mercado desde Perfiles. Brainrot Scanner y Prueba en vivo quedan en pausa.
 - **Minimize to tray / Minimizar junto al reloj.** Available in Settings → Appearance. / Disponible en Ajustes → Apariencia.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.118 · KZ-RELEASE-168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.118)**
 
