@@ -36,11 +36,18 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.134 · KZ-RELEASE-184](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.134)**
+
+- **AFK Autobuy for Amazon Luna / AFK Autobuy para Amazon Luna.** Use the assigned key to toggle Square/X in continuous hold or Repeat mode. / Activa o detén Cuadrado/X con la tecla asignada, en modo continuo o con Repetir.
+- **Release Mouse on Luna / Liberar mouse en Luna.** Hovering after release stops sending game movement. Click inside the game once to regain control. / Pasar el cursor después de liberarlo deja de mover el juego. Haz un clic dentro de la partida para recuperar el control.
+
+### Previous release / Versión anterior
+
 **[3.2.47.131 · KZ-RELEASE-181](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.131)**
 
 - **GeForce NOW Recovery / Recuperación de GeForce NOW.** The session-limit notice is recognized in 32 language variants, including Spanish (Mexico). With Auto recovery enabled, Kanblaz restarts the affected Fortnite window in the same position and profile. / Kanblaz reconoce el aviso de límite de sesión en 32 variantes, incluido el español de México. Con Recuperación auto. activada, reabre la ventana de Fortnite afectada con el mismo perfil y posición.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.128 · KZ-RELEASE-178](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.128)**
 
