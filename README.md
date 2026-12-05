@@ -36,11 +36,19 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.154 · KZ-RELEASE-204](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.154)**
+
+- **Account and membership / Cuenta y membresía.** A split panel shows your access and available Pro plans. / Un panel dividido muestra tu acceso y los planes Pro disponibles.
+- **Game news / Novedades.** Read announcements and active weekend codes. / Consulta anuncios y códigos vigentes del fin de semana.
+- **Catalog and alerts / Catálogo y avisos.** Adds Hydraberus and refines visual and audio alerts. / Se añade Hydraberus y se ajustan los avisos de imagen y sonido.
+
+### Previous release / Versión anterior
+
 **[3.2.47.136 · KZ-RELEASE-186](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.136)**
 
 - **AFK Autobuy on Luna / AFK Autobuy en Luna.** Hold and Repeat now release Square/X during a brief browser interruption and resume when the same session is ready. / Mantener y Repetir sueltan Cuadrado/X durante una interrupción breve y lo retoman cuando la misma partida vuelve a estar lista.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.134 · KZ-RELEASE-184](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.134)**
 
