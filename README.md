@@ -36,12 +36,18 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.136 · KZ-RELEASE-186](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.136)**
+
+- **AFK Autobuy on Luna / AFK Autobuy en Luna.** Hold and Repeat now release Square/X during a brief browser interruption and resume when the same session is ready. / Mantener y Repetir sueltan Cuadrado/X durante una interrupción breve y lo retoman cuando la misma partida vuelve a estar lista.
+
+### Previous release / Versión anterior
+
 **[3.2.47.134 · KZ-RELEASE-184](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.134)**
 
 - **AFK Autobuy for Amazon Luna / AFK Autobuy para Amazon Luna.** Use the assigned key to toggle Square/X in continuous hold or Repeat mode. / Activa o detén Cuadrado/X con la tecla asignada, en modo continuo o con Repetir.
 - **Release Mouse on Luna / Liberar mouse en Luna.** Hovering after release stops sending game movement. Click inside the game once to regain control. / Pasar el cursor después de liberarlo deja de mover el juego. Haz un clic dentro de la partida para recuperar el control.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.131 · KZ-RELEASE-181](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.131)**
 
