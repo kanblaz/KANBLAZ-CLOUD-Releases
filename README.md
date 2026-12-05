@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.156](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.156)**
+
+- **Redesigned updater / Actualizador rediseñado.** The window opens immediately while checking for updates and fixes overlapping button labels. / La ventana abre de inmediato mientras busca actualizaciones y corrige el texto superpuesto en los botones.
+
+### Previous release / Versión anterior
+
 **[3.2.47.155](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.155)**
 
 - **Redesigned updater / Actualizador rediseñado.** Frosted panels distinguish the installed, available, and previous versions. / El acabado esmerilado distingue la versión instalada, la disponible y la anterior.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.154](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.154)**
 
