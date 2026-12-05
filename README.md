@@ -36,34 +36,40 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
-**[3.2.47.154 · KZ-RELEASE-204](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.154)**
+**[3.2.47.155](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.155)**
+
+- **Redesigned updater / Actualizador rediseñado.** Frosted panels distinguish the installed, available, and previous versions. / El acabado esmerilado distingue la versión instalada, la disponible y la anterior.
+
+### Previous release / Versión anterior
+
+**[3.2.47.154](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.154)**
 
 - **Account and membership / Cuenta y membresía.** A split panel shows your access and available Pro plans. / Un panel dividido muestra tu acceso y los planes Pro disponibles.
 - **Game news / Novedades.** Read announcements and active weekend codes. / Consulta anuncios y códigos vigentes del fin de semana.
 - **Catalog and alerts / Catálogo y avisos.** Adds Hydraberus and refines visual and audio alerts. / Se añade Hydraberus y se ajustan los avisos de imagen y sonido.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
-**[3.2.47.136 · KZ-RELEASE-186](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.136)**
+**[3.2.47.136](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.136)**
 
 - **AFK Autobuy on Luna / AFK Autobuy en Luna.** Hold and Repeat now release Square/X during a brief browser interruption and resume when the same session is ready. / Mantener y Repetir sueltan Cuadrado/X durante una interrupción breve y lo retoman cuando la misma partida vuelve a estar lista.
 
 ### Earlier release / Versión previa
 
-**[3.2.47.134 · KZ-RELEASE-184](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.134)**
+**[3.2.47.134](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.134)**
 
 - **AFK Autobuy for Amazon Luna / AFK Autobuy para Amazon Luna.** Use the assigned key to toggle Square/X in continuous hold or Repeat mode. / Activa o detén Cuadrado/X con la tecla asignada, en modo continuo o con Repetir.
 - **Release Mouse on Luna / Liberar mouse en Luna.** Hovering after release stops sending game movement. Click inside the game once to regain control. / Pasar el cursor después de liberarlo deja de mover el juego. Haz un clic dentro de la partida para recuperar el control.
 
 ### Earlier release / Versión previa
 
-**[3.2.47.131 · KZ-RELEASE-181](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.131)**
+**[3.2.47.131](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.131)**
 
 - **GeForce NOW Recovery / Recuperación de GeForce NOW.** The session-limit notice is recognized in 32 language variants, including Spanish (Mexico). With Auto recovery enabled, Kanblaz restarts the affected Fortnite window in the same position and profile. / Kanblaz reconoce el aviso de límite de sesión en 32 variantes, incluido el español de México. Con Recuperación auto. activada, reabre la ventana de Fortnite afectada con el mismo perfil y posición.
 
 ### Earlier release / Versión previa
 
-**[3.2.47.128 · KZ-RELEASE-178](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.128)**
+**[3.2.47.128](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.128)**
 
 - **Holiday splash / Portada festiva.** Christmas and New Year greetings in English, with three extra seconds on screen. / Saludos de Navidad y Año Nuevo en inglés, con tres segundos más en pantalla.
 - **Brainrot Market.** Open the marketplace from Profiles. Brainrot Scanner and Live Test are paused. / Acceso al mercado desde Perfiles. Brainrot Scanner y Prueba en vivo quedan en pausa.
@@ -71,7 +77,7 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ### Earlier release / Versión previa
 
-**[3.2.47.118 · KZ-RELEASE-168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.118)**
+**[3.2.47.118](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.118)**
 
 - **Account & membership:** choose a plan in one panel and continue to Stripe. You can reopen or copy the same checkout link. / Elige tu plan en un solo panel y continúa a Stripe. Puedes reabrir o copiar el mismo enlace de pago.
 - **Persistent sign-in:** to enable it after upgrading, select your existing Google account once from Account. / Para activarlo tras actualizar, selecciona tu misma cuenta de Google una vez desde Cuenta.
@@ -79,7 +85,7 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ### Earlier release / Versión previa
 
-**[3.2.47.109 — KZ-RELEASE-158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.109)**
+**[3.2.47.109](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/v3.2.47.109)**
 
 - **AFK Autobuy:** assigned-key start/stop, hold or repeat compatibility, and optional screen muting while enabled rare alerts remain active. / Tecla asignada para iniciar/detener, sostenido o repetición y silencio opcional conservando los avisos habilitados.
 - **ABSOLUTE / GOAT clips:** embedded colored frame, rarity label and **Recorded by Kanblaz Cloud** watermark, without a profile label in the artwork. / Marco, rareza y marca integrados en el video, sin perfil en el diseño.
