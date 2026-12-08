@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.159](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.159)**
+
+- **Steal The Brainrot catalog / Catálogo de Steal The Brainrot.** Matched names and rarities with Brainrot Market, added Mundialo Campiono as Eternal and corrected legacy rarity entries. / Se alinearon nombres y rarezas con Brainrot Market, se añadió Mundialo Campiono como Eternal y se corrigieron rarezas del catálogo de respaldo.
+
+### Previous release / Versión anterior
+
 **[3.2.47.158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.158)**
 
 - **Profiles menu / Menú de perfiles.** Actions appear when they apply. / Las acciones aparecen cuando corresponde.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.157](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.157)**
 
