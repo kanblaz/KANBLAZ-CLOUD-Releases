@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.160](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.160)**
+
+- **Update recovery and bilingual guide / Recuperación de actualizaciones y guía bilingüe.** The app retries reopening after temporary Windows blocks and includes the walkthrough in English and Spanish. / La app reintenta la reapertura ante bloqueos temporales de Windows e incluye una guía en video en inglés y español.
+
+### Previous release / Versión anterior
+
 **[3.2.47.159](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.159)**
 
 - **Steal The Brainrot catalog / Catálogo de Steal The Brainrot.** Matched names and rarities with Brainrot Market, added Mundialo Campiono as Eternal and corrected legacy rarity entries. / Se alinearon nombres y rarezas con Brainrot Market, se añadió Mundialo Campiono como Eternal y se corrigieron rarezas del catálogo de respaldo.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.158)**
 
