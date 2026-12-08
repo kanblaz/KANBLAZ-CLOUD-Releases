@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.158](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.158)**
+
+- **Profiles menu / Menú de perfiles.** Actions appear when they apply. / Las acciones aparecen cuando corresponde.
+
+### Previous release / Versión anterior
+
 **[3.2.47.157](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.157)**
 
 - **Settings and notifications / Ajustes y notificaciones.** Faster settings panels, three appearance palettes, and filtering by rarity and alert type. / Paneles de ajustes más rápidos, tres paletas de apariencia y filtros por rareza y tipo de aviso.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.156](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.156)**
 
