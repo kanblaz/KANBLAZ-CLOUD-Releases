@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.161](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.161)**
+
+- **Screens and GO UP / Pantallas y GO UP.** Assign multiple screens to STB or GO UP from Notifications, with separate alerts and Auto Clip. / Asigna varias pantallas a STB o GO UP desde Notificaciones, con avisos y Auto Clip por mapa.
+
+### Previous release / Versión anterior
+
 **[3.2.47.160](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.160)**
 
 - **Update recovery and bilingual guide / Recuperación de actualizaciones y guía bilingüe.** The app retries reopening after temporary Windows blocks and includes the walkthrough in English and Spanish. / La app reintenta la reapertura ante bloqueos temporales de Windows e incluye una guía en video en inglés y español.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.159](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.159)**
 
