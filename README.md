@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.162](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.162)**
+
+- **Faster alerts / Avisos más rápidos.** STB and GO UP can show alerts and record clips at the same time. After a GeForce restart, enabled alerts and Auto Clip resume when playable video returns. / STB y GO UP pueden mostrar avisos y grabar clips al mismo tiempo. Tras reiniciar GeForce, los avisos y Auto Clip que estén activados se reanudan al volver el video del juego.
+
+### Previous release / Versión anterior
+
 **[3.2.47.161](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.161)**
 
 - **Screens and GO UP / Pantallas y GO UP.** Assign multiple screens to STB or GO UP from Notifications, with separate alerts and Auto Clip. / Asigna varias pantallas a STB o GO UP desde Notificaciones, con avisos y Auto Clip por mapa.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.160](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.160)**
 
