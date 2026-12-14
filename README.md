@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.163](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.163)**
+
+- **Live map activity / Ventanas en juego.** Admin Center shows active windows for STB and GO UP. GeForce can recover the affected window after confirmed session loss. / Admin Center muestra las ventanas en juego para STB y GO UP. GeForce puede recuperar la ventana afectada cuando se confirma la pérdida de la sesión.
+
+### Previous release / Versión anterior
+
 **[3.2.47.162](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.162)**
 
 - **Faster alerts / Avisos más rápidos.** STB and GO UP can show alerts and record clips at the same time. After a GeForce restart, enabled alerts and Auto Clip resume when playable video returns. / STB y GO UP pueden mostrar avisos y grabar clips al mismo tiempo. Tras reiniciar GeForce, los avisos y Auto Clip que estén activados se reanudan al volver el video del juego.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.161](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.161)**
 
