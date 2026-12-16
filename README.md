@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.165](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.165)**
+
+- **Session clocks.** Xbox Cloud Gaming and GeForce NOW now show a countdown for each window. At 00:00, automatic recovery checks that the session ended before reopening that window. / **Relojes de sesión.** Xbox Cloud Gaming y GeForce NOW muestran una cuenta regresiva por ventana. Al llegar a 00:00, la recuperación automática comprueba que la sesión terminó antes de reabrir esa ventana.
+
+### Previous release / Versión anterior
+
 **[3.2.47.164](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.164)**
 
 - **STB Spawn.** Follow the next announced spawn with a floating countdown. Open the tab for a quick guide and controls for size, opacity and position. / Sigue el próximo spawn anunciado con una cuenta regresiva flotante. Abre la pestaña para ver la guía rápida y ajustar el tamaño, la opacidad y la posición.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.163](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.163)**
 
