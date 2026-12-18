@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.166](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.166)**
+
+- **Small screens.** Settings panels stay in view, and the profile list remains usable when you select several windows. This update also improves Xbox sign-in recovery and AFK Autobuy shortcuts. / **Pantallas pequeñas.** Los paneles de Ajustes se mantienen a la vista y puedes recorrer los perfiles aunque selecciones varias ventanas. También mejoran la recuperación del inicio de sesión de Xbox y los atajos de AFK Autobuy.
+
+### Previous release / Versión anterior
+
 **[3.2.47.165](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.165)**
 
 - **Session clocks.** Xbox Cloud Gaming and GeForce NOW now show a countdown for each window. At 00:00, automatic recovery checks that the session ended before reopening that window. / **Relojes de sesión.** Xbox Cloud Gaming y GeForce NOW muestran una cuenta regresiva por ventana. Al llegar a 00:00, la recuperación automática comprueba que la sesión terminó antes de reabrir esa ventana.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.164](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.164)**
 
