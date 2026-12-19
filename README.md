@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.167](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.167)**
+
+- **Xbox Cloud Gaming.** End and restart the selected games or all open Xbox games. The dialog shows the number of games, and each game reopens after Xbox confirms its exit. / **Xbox Cloud Gaming.** Puedes finalizar y reiniciar las partidas seleccionadas o todas las abiertas. El cuadro indica cuántas partidas se reiniciarán. Cada una se reabre cuando Xbox confirma su cierre.
+
+### Previous release / Versión anterior
+
 **[3.2.47.166](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.166)**
 
 - **Small screens.** Settings panels stay in view, and the profile list remains usable when you select several windows. This update also improves Xbox sign-in recovery and AFK Autobuy shortcuts. / **Pantallas pequeñas.** Los paneles de Ajustes se mantienen a la vista y puedes recorrer los perfiles aunque selecciones varias ventanas. También mejoran la recuperación del inicio de sesión de Xbox y los atajos de AFK Autobuy.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.165](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.165)**
 
