@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.168)**
+
+- **News** — Choose **View full poster** to open the second page of an announcement. Weekend codes stay visible on both pages. / **Novedades** — Pulsa **Ver cartel completo** para abrir la segunda página de un anuncio. Los códigos del fin de semana siguen visibles en ambas páginas.
+
+### Previous release / Versión anterior
+
 **[3.2.47.167](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.167)**
 
 - **Xbox Cloud Gaming.** End and restart the selected games or all open Xbox games. The dialog shows the number of games, and each game reopens after Xbox confirms its exit. / **Xbox Cloud Gaming.** Puedes finalizar y reiniciar las partidas seleccionadas o todas las abiertas. El cuadro indica cuántas partidas se reiniciarán. Cada una se reabre cuando Xbox confirma su cierre.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.166](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.166)**
 
