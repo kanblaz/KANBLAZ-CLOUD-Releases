@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.169](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.169)**
+
+- **Amazon Luna** — Start or stop AFK Autobuy in Settings or with your saved shortcut. The Luna counter shows how many windows confirmed the first X press. / **Amazon Luna** — Inicia o detén AFK Autobuy en Ajustes o con el atajo guardado. El contador de Luna muestra cuántas ventanas confirmaron la primera pulsación de X.
+
+### Previous release / Versión anterior
+
 **[3.2.47.168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.168)**
 
 - **News** — Choose **View full poster** to open the second page of an announcement. Weekend codes stay visible on both pages. / **Novedades** — Pulsa **Ver cartel completo** para abrir la segunda página de un anuncio. Los códigos del fin de semana siguen visibles en ambas páginas.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.167](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.167)**
 
