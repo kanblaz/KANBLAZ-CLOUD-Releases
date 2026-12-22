@@ -36,11 +36,17 @@ Official builds can also use **Check for updates** after closing game sessions. 
 
 ## Latest update / Última actualización
 
+**[3.2.47.170](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.170)**
+
+- **Amazon Luna** — If your game is running but the profile still says **Page ready**, select **Start AFK Autobuy** to check again. / Si ya estás jugando y el perfil sigue en **Página lista**, pulsa **Iniciar AFK Autobuy** para volver a comprobar la partida.
+
+### Previous release / Versión anterior
+
 **[3.2.47.169](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.169)**
 
 - **Amazon Luna** — Start or stop AFK Autobuy in Settings or with your saved shortcut. The Luna counter shows how many windows confirmed the first X press. / **Amazon Luna** — Inicia o detén AFK Autobuy en Ajustes o con el atajo guardado. El contador de Luna muestra cuántas ventanas confirmaron la primera pulsación de X.
 
-### Previous release / Versión anterior
+### Earlier release / Versión previa
 
 **[3.2.47.168](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.168)**
 
