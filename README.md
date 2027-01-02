@@ -17,8 +17,8 @@ It provides launch options for **Xbox Cloud Gaming**, **NVIDIA GeForce NOW**, an
 ## Download / Descargar
 
 - **[Windows 64-bit installer — recommended / instalador recomendado](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/latest/download/KANBLAZ.CLOUD.exe)**
-- **[Windows 64-bit portable ZIP](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/latest/download/KANBLAZ-CLOUD-win-x64.zip)**
-- **[Windows 32-bit — x86](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/latest/download/KANBLAZ-CLOUD-win-x86.zip)**
+- **[Windows 64-bit portable ZIP](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/download/3.2.47.172/KANBLAZ-CLOUD-3.2.47.172-x64.zip)**
+- **[Windows 32-bit — x86](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/download/3.2.47.172/KANBLAZ-CLOUD-3.2.47.172-x86.zip)**
 - [Release notes, requirements and checksums / Novedades, requisitos y hashes](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/latest)
 
 Download the installer or named Windows ZIP, not GitHub's automatically generated Source code archives. This repository contains distribution documentation only, not the application source code.
@@ -30,18 +30,26 @@ Descarga el instalador o ZIP de Windows, no los archivos Source code generados p
 1. Close Kanblaz and finish game sessions first / Cierra Kanblaz y termina las partidas primero.
 2. **Installer:** run **KANBLAZ.CLOUD.exe** and follow the steps. It installs for your Windows user without requesting administrator rights; a desktop shortcut is optional. / **Instalador:** ejecuta **KANBLAZ.CLOUD.exe** y sigue los pasos. Instala para tu usuario de Windows, sin pedir administrador; el acceso directo de escritorio es opcional.
 3. **Portable ZIP:** extract the ENTIRE ZIP into a new folder and open **KANBLAZ CLOUD.exe** (or **ABRIR KANBLAZ.bat** when included). Keep all files together. / **ZIP portable:** extrae TODO en una carpeta nueva y abre el EXE o **ABRIR KANBLAZ.bat** si se incluye. Conserva todos los archivos juntos.
-4. Existing profiles and local preferences are retained. Read **README.html** for prerequisites. / Se conservan perfiles y preferencias locales. Consulta **README.html** para los requisitos.
+4. Back up your profiles and settings before installing. / Haz una copia de tus perfiles y ajustes antes de instalar.
 
-Official builds can also use **Check for updates** after closing game sessions. Older test builds with update checks disabled need a manual installation once. / Las versiones oficiales también pueden usar **Buscar actualizaciones** tras cerrar las sesiones. Las pruebas antiguas con la consulta desactivada requieren una instalación manual una vez.
+**From 3.2.47.171 or earlier**, download the signed installer manually. For the portable version, extract the complete ZIP to a new folder. The older updater cannot install this release. Automatic rollback to an unsigned build is unavailable.
+
+**Desde 3.2.47.171 o una anterior**, descarga el instalador firmado manualmente. Si usas la versión portable, extrae el ZIP completo en una carpeta nueva. El actualizador anterior no puede instalar esta versión. No se puede volver automáticamente a una versión sin firma.
 
 ## Latest update / Última actualización
 
-**[3.2.47.171](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.171)**
+**[3.2.47.172](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.172)**
 
-- This update is optional. In 3.2.47.170 you can select **Later**. Starting with 3.2.47.171, choose **More → Check for updates** to look for new versions. The Windows installer is unsigned.
-- Esta actualización es opcional. En la 3.2.47.170 puedes elegir **Después**. A partir de la 3.2.47.171, usa **Más → Buscar actualizaciones** para consultar nuevas versiones. El instalador de Windows se distribuye sin firma digital.
+- Signed Windows installer, per-profile phone alerts and controller switching after closing Luna. In each profile, set **COLLECTION → CALLOUT NAMES** to **ETERNAL+**.
+- Instalador firmado para Windows, avisos al celular por perfil y cambio de modo del mando después de cerrar Luna. En cada perfil, elige **ETERNAL+** en **COLLECTION → CALLOUT NAMES**.
 
 ### Previous release / Versión anterior
+
+**[3.2.47.171](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.171)**
+
+- Optional updates with a manual check in the More menu. / Actualizaciones opcionales con consulta manual en el menú Más.
+
+### Earlier release / Versión previa
 
 **[3.2.47.170](https://github.com/kanblaz/KANBLAZ-CLOUD-Releases/releases/tag/3.2.47.170)**
 
@@ -205,6 +213,6 @@ PRO: USD 5/mes, USD 20/6 meses, USD 30/año. Renovación automática hasta cance
 
 Requires .NET Framework 4.8, Microsoft Edge WebView2 Runtime and the matching Visual C++ runtime. The x86 build was tested as a 32-bit process on 64-bit Windows, not on native 32-bit Windows. Per-window audio capture requires Windows build 20348+ and is unavailable on standard 32-bit Windows 10; OCR/visual alerts are separate.
 
-Executables are currently **unsigned**. Windows may display SmartScreen or antivirus warnings. **Do not disable Defender or add exclusions.** Verify the release checksums; a checksum is not a malware-safety guarantee.
+The 3.2.47.172 installer and Windows clients are digitally signed. Verify the signature and compare your download with **SHA256.txt**. Keep Microsoft Defender enabled.
 
-Los ejecutables aún **no tienen firma digital**. Windows puede mostrar advertencias. **No desactives Defender ni agregues exclusiones.** Verifica los hashes publicados; un hash no garantiza ausencia de malware.
+El instalador y los clientes de Windows de la 3.2.47.172 tienen firma digital. Comprueba la firma y compara la descarga con **SHA256.txt**. Mantén Microsoft Defender activado.
